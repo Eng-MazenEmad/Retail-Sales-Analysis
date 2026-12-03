@@ -70,13 +70,13 @@ Retail-Sales-Analysis/
 │   ├── Cleaned_Sales.csv      # Analysis-ready transactions (1,207 rows, 23 columns)
 │   └── Cleaned_Targets.csv    # Cleaned targets (183 rows)
 ├── src/
-│   └── Retail_Sales_Analysis.ipynb   # Cleaning pipeline, outlier checks, SQL analysis, charts, conclusions
+│   └── Retail_Sales_Analysis.ipynb  # Cleaning pipeline, outlier checks, SQL analysis, charts, conclusions
 ├── Dashboard/
 │   └── Final Dashboard.rar    # Power BI project (PBIP): report pages + semantic model
 ├── Infographic/
 │   └── Retail Sales Analysis Infographic   #
 ├── Documentation & Presentation/
-│   ├── Retail_Sales_Documentation          # Project report, methodology, and data dictionary
+│   ├── Retail_Sales_Documentation       # Project report, methodology, and data dictionary
 │   ├── Retail_Sales_Presentation        # Slide deck summarizing insights and
 └── README.md
 ```
