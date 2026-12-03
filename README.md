@@ -1,13 +1,17 @@
-# 🛒 Retail-Sales-Analysis
+# 🛒 Retail Sales Analysis
 
-## 📌 Project Name
-Retail Sales Analysis
-
-## 🛡️ Team Name
-Avengers
+> **DEPI Graduation Project · Team Avengers** — end-to-end analysis of retail sales transactions (March 2020 – March 2025): data cleaning, SQL/Python analysis, sales-vs-target tracking, and a Power BI dashboard.
 
 ## 💡 Project Idea
 A comprehensive data analysis project focused on analyzing retail store sales data. The project involves data cleaning, exploratory data analysis (EDA) using SQL and Python to extract key business insights (such as category and regional performance impact), and designing an interactive Power BI or Tableau dashboard to present the final findings.
+
+## 📌 Project Overview
+
+This project turns raw retail order records into business insight. It covers:
+
+1. **Data cleaning** of 1,219 raw transaction lines into 1,207 analysis-ready lines (standardized schema, dates, numerics, categories, duplicates).
+2. **Exploratory analysis** in SQL (PostgreSQL) and Python (Pandas, Matplotlib) answering 10 business questions on categories, regions, segments, channels, discounts, returns, delivery and targets.
+3. **Power BI dashboard** (`Dashboard/Final Dashboard.rar`) built on a star-style model of Orders, Products, Customers, Returns, Targets and a Date table.
 
 ## 👥 Team Members
 
@@ -54,9 +58,26 @@ A comprehensive data analysis project focused on analyzing retail store sales da
 | :--- | :--- |
 | Amr Ayyad | CAI5_DAT3_S1_DEPI5 |
 
-## 📁 Project Files
-- `data/` - Raw and cleaned dataset files (CSV/Excel).
-- `notebooks/` - Jupyter notebooks for data cleaning, EDA, and modeling.
-- `sql/` - SQL queries used for data extraction and transformation.
-- `dashboard/` - Power BI (`.pbix`) or Tableau workbook files (`.twbx`).
-- `reports/` - Final project report and presentation slides.
+> Full methodology and tables: see the project report (`reports/`) and the analysis notebook.
+
+## 🗂️ Repository Structure
+
+```
+Retail-Sales-Analysis/
+├── Datasets/
+│   ├── Raw_Sales.csv          # Source transactions (1,219 lines, messy headers and values)
+│   ├── Raw_Targets.csv        # Monthly targets by category (183 rows)
+│   ├── Cleaned_Sales.csv      # Analysis-ready transactions (1,207 rows, 23 columns)
+│   └── Cleaned_Targets.csv    # Cleaned targets (183 rows)
+├── src/
+│   └── Retail_Sales_Analysis.ipynb   # Cleaning pipeline, outlier checks, SQL analysis, charts, conclusions
+├── Dashboard/
+│   └── Final Dashboard.rar    # Power BI project (PBIP): report pages + semantic model
+├── Infographic/
+│   └── Retail Sales Analysis Infographic   #
+├── Documentation & Presentation/
+│   ├── Retail_Sales_Documentation          # Project report, methodology, and data dictionary
+│   ├── Retail_Sales_Presentation        # Slide deck summarizing insights and
+└── README.md
+```
+
