@@ -18,11 +18,11 @@ This project turns raw retail order records into business insight. It covers:
 | Member Name | Role |
 | :--- | :--- |
 | Mazen Emad Abdelsattar Sabbah | Team Leader |
-| Ahmed Ali Mohsen Ibrahim | |
-| Abram Makarem Fouad Hnain | |
-| Jovany George Adel Helmy | |
-| Khaled Mohammed Ali Ahmed | |
-| Zyad Aly Mohamed Aly | |
+| Ahmed Ali Mohsen Ibrahim | Member |
+| Abram Makarem Fouad Hnain | Member |
+| Jovany George Adel Helmy | Member |
+| Khaled Mohammed Ali Ahmed | Member |
+| Zyad Aly Mohamed Aly | Member |
 
 ## 📅 Work Plan (4-Week Roadmap)
 
@@ -70,7 +70,7 @@ Retail-Sales-Analysis/
 │   ├── Cleaned_Sales.csv      # Analysis-ready transactions (1,207 rows, 23 columns)
 │   └── Cleaned_Targets.csv    # Cleaned targets (183 rows)
 ├── src/
-│   └── Retail_Sales_Analysis.ipynb # Cleaning pipeline, outlier checks, SQL analysis, charts,conclusions
+│   └── Retail_Sales_Analysis.ipynb # Cleaning pipeline, outlier checks, SQL analysis, charts
 ├── Dashboard/
 │   └── Final Dashboard.rar    # Power BI project (PBIP): report pages + semantic model
 ├── Infographic/
