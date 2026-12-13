@@ -69,35 +69,20 @@ This project turns raw retail order records into business insight. It covers:
 ```
 
 Retail-Sales-Analysis/
-
 ├── Datasets/
-
-│ ├── Raw_Sales.csv # Source transactions (1,219 lines, messy headers and values)
-
-│ ├── Raw_Targets.csv # Monthly targets by category (183 rows)
-
-│ ├── Cleaned_Sales.csv # Analysis-ready transactions (1,207 rows, 23 columns)
-
-│ └── Cleaned_Targets.csv # Cleaned targets (183 rows)
-
+│   ├── Raw_Sales.csv                  # Source transactions (1,219 lines, messy headers and values)
+│   ├── Raw_Targets.csv                # Monthly targets by category (183 rows)
+│   ├── Cleaned_Sales.csv              # Analysis-ready transactions (1,207 rows, 23 columns)
+│   └── Cleaned_Targets.csv            # Cleaned targets (183 rows)
 ├── src/
-
-│ └── Retail_Sales_Analysis.ipynb # Cleaning pipeline, outlier checks, SQL analysis, charts
-
+│   └── Retail_Sales_Analysis.ipynb    # Cleaning pipeline, outlier checks, SQL analysis, charts
 ├── Dashboard/
-
-│ └── Final Dashboard.rar # Power BI project (PBIP): report pages + semantic model
-
+│   └── Final Dashboard.rar            # Power BI project (PBIP): report pages + semantic model
 ├── Infographic/
-
-│ └── Retail Sales Analysis Infographic # Visual overview of the project and tools used
-
+│   └── Retail Sales Analysis Infographic   # Visual overview of the project and tools used
 ├── Documentation & Presentation/
-
-│ ├── Retail_Sales_Documentation # Project report, methodology, and data dictionary
-
-│ ├── Retail_Sales_Presentation # Slide deck summarizing insights and
-
+│   ├── Retail_Sales_Documentation       # Project report, methodology, and data dictionary
+│   └── Retail_Sales_Presentation        # Slide deck summarizing insights and findings
 └── README.md
 
 ```
