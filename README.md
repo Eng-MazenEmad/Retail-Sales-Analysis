@@ -1,6 +1,8 @@
 # 🛒 Retail Sales Analysis
 
 > **DEPI Graduation Project · Team Avengers** — end-to-end analysis of retail sales transactions (March 2020 – March 2025): data cleaning, SQL/Python analysis, sales-vs-target tracking, and a Power BI dashboard.
+>
+> 📁 **Project Drive Folder:** [Google Drive – Retail Sales Analysis](https://drive.google.com/drive/folders/1IaR6dlKhy8Sf0_L9PkmhPhph-2IleFbZ?usp=sharing)
 
 ## 💡 Project Idea
 A comprehensive data analysis project focused on analyzing retail store sales data. The project involves data cleaning, exploratory data analysis (EDA) using SQL and Python to extract key business insights (such as category and regional performance impact), and designing an interactive Power BI or Tableau dashboard to present the final findings.
@@ -58,26 +60,6 @@ This project turns raw retail order records into business insight. It covers:
 | :--- | :--- |
 | Amr Ayyad | CAI5_DAT3_S1_DEPI5 |
 
-> Full methodology and tables: see the project report (`reports/`) and the analysis notebook.
+> Full methodology, datasets, dashboard, and presentation files are available in the [Project Drive Folder](https://drive.google.com/drive/folders/1IaR6dlKhy8Sf0_L9PkmhPhph-2IleFbZ?usp=sharing), `reports/`, and the analysis notebook.
 
 ## 🗂️ Repository Structure
-
-```
-Retail-Sales-Analysis/
-├── Datasets/
-│   ├── Raw_Sales.csv          # Source transactions (1,219 lines, messy headers and values)
-│   ├── Raw_Targets.csv        # Monthly targets by category (183 rows)
-│   ├── Cleaned_Sales.csv      # Analysis-ready transactions (1,207 rows, 23 columns)
-│   └── Cleaned_Targets.csv    # Cleaned targets (183 rows)
-├── src/
-│   └── Retail_Sales_Analysis.ipynb # Cleaning pipeline, outlier checks, SQL analysis, charts
-├── Dashboard/
-│   └── Final Dashboard.rar    # Power BI project (PBIP): report pages + semantic model
-├── Infographic/
-│   └── Retail Sales Analysis Infographic   # Visual overview of the project and tools used
-├── Documentation & Presentation/
-│   ├── Retail_Sales_Documentation       # Project report, methodology, and data dictionary
-│   ├── Retail_Sales_Presentation        # Slide deck summarizing insights and
-└── README.md
-```
-
